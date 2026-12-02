@@ -58,11 +58,11 @@ The project aims to:
 8. Team Members and Roles
 Team AUTOBOTS | Team Number: 7 | Section: BSIT - 2110
 Team Member	Assigned Role
-TOLEDO, VON BRYAN C.	To be assigned / confirmed
-PEREZ, SEAN ELDWIN H.	To be assigned / confirmed
-TEVES, TRISHIA	To be assigned / confirmed
-ARCENO, REBECA JOY	To be assigned / confirmed
-LASAC, REYNALYN	To be assigned / confirmed
+TOLEDO, VON BRYAN C.	Team Leader / confirmed
+PEREZ, SEAN ELDWIN H.	Lead developer / confirmed
+TEVES, TRISHIA	System design lead / confirmed
+ARCENO, REBECA JOY	Documentation / confirmed
+LASAC, REYNALYN Documentation / confirmed
 Note: Update the assigned roles based on the actual contributions of each member.
 
 9. OOP Concepts Demonstrated
